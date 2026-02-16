@@ -1,0 +1,7 @@
+{
+  "name": "Condon Dairy Services Management",
+  "description": "Professional dairy services ERP with dual-document billing (Farmer Statements & Accountant Invoices), job tracking, inventory management, and mobile-first responsive design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
